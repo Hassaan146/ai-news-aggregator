@@ -1,3 +1,7 @@
+<a href="https://ai-news-aggregator-weld.vercel.app"><img src="https://raw.githubusercontent.com/Hassaan146/Hassaan146/main/assets/work-asme.svg" width="100%" alt="Asme reads 164 AI news sites and keeps five stories" /></a>
+
+**[Open the live app](https://ai-news-aggregator-weld.vercel.app)**
+
 # AI News Aggregator
 
 AI News Aggregator is a full-stack AI news product that scrapes trusted AI
